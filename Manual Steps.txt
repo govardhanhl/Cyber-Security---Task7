@@ -1,0 +1,55 @@
+Manual Steps
+Step 1 – Open Extension Manager
+
+Chrome:
+Go to chrome://extensions/ in your address bar
+or click ⋮ → More Tools → Extensions
+
+Step 2 – Review Installed Extensions
+
+Check the list of all installed extensions.
+
+Note each extension’s:
+
+Name
+
+Developer/Publisher
+
+Description
+
+Permissions requested (for example, “Read and change all your data on all websites”)
+
+Step 3 – Evaluate Each Extension
+
+Look for these red flags:
+
+Unknown developer or poor reviews
+
+Excessive permissions (e.g., reading data from all sites, accessing clipboard)
+
+You don’t remember installing it
+
+Strange behavior (ads, pop-ups, redirects, or slowdown after installing)
+
+If any of these apply → mark it as suspicious.
+
+Step 4 – Research
+
+Google the extension’s name with keywords like “malware” or “review.”
+Example: “PDF Converter Chrome extension malware”
+
+Visit the Chrome Web Store / Mozilla Add-ons page to check reviews and rating.
+
+Step 5 – Remove or Disable Suspicious Extensions
+
+In Chrome: click Remove or toggle off the switch.
+
+In Firefox: click Remove or Disable.
+
+Restart your browser afterward.
+
+Step 6 – Verify Browser Performance
+
+Reopen the browser.
+
+Notice if speed, stability, or page loading improves.
